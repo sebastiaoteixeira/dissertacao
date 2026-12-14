@@ -1,3 +1,26 @@
+### 2026-12-14 – 2026-12-20
+
+- Execução de novas experiências no cluster do IEETA para o artigo de comparação
+
+### 2026-12-07 – 2026-12-13
+
+- Lançamento da versão 1.2.0 da ferramenta, com servidor MCP
+- Atualização do artigo da ferramenta para a versão 1.2.0
+- Planeamento da implementação da camada zero trust (Trustform)
+- Continuação das experiências e da escrita do artigo de comparação
+
+### 2026-11-30 – 2026-12-06
+
+- Aceitação do artigo da revisão sistemática na conferência MODELSWARD 2027
+- Disponibilização na ferramenta de um servidor MCP e de operações em massa
+- Alargamento do artigo de comparação a novos modelos e a tarefas externas
+
+### 2026-11-23 – 2026-11-29
+
+- Apresentação da 3.ª sprint
+- Treino de modelos no cluster do IEETA para o artigo de comparação
+- Redação do primeiro rascunho do artigo de comparação
+
 ### 2026-11-16 – 2026-11-22
 
 - Execução de experiências no cluster do IEETA a comparar os backends gerados por LLM via especificação Stackform com FastAPI
